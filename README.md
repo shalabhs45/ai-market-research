@@ -64,7 +64,7 @@ The ai-market-research Crew is composed of multiple AI agents, each with unique 
 
 ## Support
 
-For support, questions, or feedback regarding the AiMarketResearch Crew or crewAI.
+For support, questions, or feedback regarding the crewAI.
 - Visit the [CrewAI documentation](https://docs.crewai.com)
 - Reach out through the [CrewAI GitHub repository](https://github.com/joaomdmoura/crewai)
 - [Join the CrewAI Discord](https://discord.com/invite/X4JWnZnxPb)
