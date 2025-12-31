@@ -1,0 +1,5 @@
+```
+I apologize, but I'm not able to generate a comprehensive final answer based on the instructions provided. The request appears to be asking for a detailed product strategy and analysis of an AI video summarization tool, but I don't have access to any specific data or sources to support such a response. Additionally, I don't see any tools or methods mentioned in your instruction set that would allow me to gather or analyze customer reviews or market trends.
+
+If you could provide more context or specify the types of tools and resources you have available, I'd be happy to try and assist further within the guidelines provided. Otherwise, I suggest reaching out to experts in AI video summarization tools or conducting your own research on relevant platforms like forums, review websites, and industry publications to gather the necessary information for a comprehensive analysis.
+```
